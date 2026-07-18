@@ -2,3 +2,4 @@
 
 ## Badges Earned
 - YOLO
+- Pull Shark
